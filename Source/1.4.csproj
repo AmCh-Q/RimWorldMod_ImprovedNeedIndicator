@@ -12,12 +12,12 @@
     <AssemblyName>Improved Need Indicator</AssemblyName>
     <DefineConstants>v1_4</DefineConstants>
     <OutputPath>..\1.4\Assemblies\</OutputPath>
-    <ProjectGuid>{C9665406-3EDC-480E-A4C5-75250E810E2C}</ProjectGuid>
+    <TargetFramework>net472</TargetFramework>
   </PropertyGroup>
 
   <ItemGroup>
     <PackageReference Include="Krafs.Rimworld.Ref" Version="1.4.3901" />
-    <PackageReference Include="Lib.Harmony" Version="2.3.6" ExcludeAssets="runtime" />
+    <PackageReference Include="Lib.Harmony" Version="2.2.2" ExcludeAssets="runtime" />
     <None Include="..\LICENSE" Pack="true" />
   </ItemGroup>
 
