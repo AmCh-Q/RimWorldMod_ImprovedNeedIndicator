@@ -1,0 +1,30 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0">
+
+  <PropertyGroup>
+    <BaseIntermediateOutputPath>..\obj\1.7\</BaseIntermediateOutputPath>
+    <MSBUildProjectExtensionsPath>..\obj\1.7\</MSBUildProjectExtensionsPath>
+  </PropertyGroup>
+
+  <Import Project="Sdk.props" Sdk="Microsoft.NET.Sdk" />
+
+  <PropertyGroup>
+    <AssemblyName>Improved Need Indicator</AssemblyName>
+    <DefineConstants>v1_7</DefineConstants>
+    <OutputPath>..\1.7\Assemblies\</OutputPath>
+    <TargetFramework>net10.0</TargetFramework>
+    <!-- Disable generated dependency file, as this is a mod, not standalone app
+    2026-10-12: There is no official documentation of it yet, so source code below
+    https://github.com/dotnet/sdk/blob/a9d9e0a552ee177088ded0ef09f6061a44223596/src/Tasks/Microsoft.NET.Build.Tasks/build/Microsoft.NET.Sdk.targets#L93-L108 -->
+    <GenerateDependencyFile>false</GenerateDependencyFile>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Krafs.Rimworld.Ref" Version="1.7.*" />
+    <PackageReference Include="Lib.Harmony.Ref" Version="3.0.0-rc.11" />
+    <None Include="..\LICENSE" Pack="true" />
+  </ItemGroup>
+
+  <Import Project="Sdk.targets" Sdk="Microsoft.NET.Sdk" />
+
+</Project>
